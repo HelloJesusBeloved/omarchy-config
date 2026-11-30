@@ -30,6 +30,7 @@ local SUPER_SHIFT = {
   "RIGHT",
   "UP",
   "DOWN",
+  "P",
 }
 
 for _, key in ipairs(SUPER_SHIFT) do
@@ -595,6 +596,9 @@ o.bind("SUPER + SHIFT + CTRL + ALT + Return", "Brave", "brave \"$(wl-paste --no-
 
 --Remmina = Super + Shift + R
 o.bind("SUPER + SHIFT + R", "Remmina", "remmina")
+
+--Prism Launcher = Super + Shift + P
+o.bind("SUPER + SHIFT + P", "PrismLauncher", "prismlauncher")
 
 
 --End-Custom
